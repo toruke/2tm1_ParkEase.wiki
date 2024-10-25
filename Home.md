@@ -37,7 +37,7 @@ c) Le calcul et la gestion des paiements : Le système peut calculer directement
 
 Optionnel : 
 
-- Les abonnements  
+- Les abonnements : permettre au personne qui utilise le parking d'avoir un abonnement a l'année via notre application et ne devront pas payer  
 - Rapports détaillés : Avoir des statistiques sur l’occupation du parking et en déduire les heures de pointe ainsi que le nombre de véhicules qui passent par jour. Il aimerait également les revenus par jour, semaine et mois de son parking. 
 - Des alertes automatiques : Recevoir un avertissement quand le parking est presque plein ou s'il y a un souci avec le paiement. 
 _________________________________________________________________________________ 
@@ -60,7 +60,7 @@ ________________________________________________________________________________
 8. Gestion du projet : 
 
 Deux réunions par semaine pour faire le point sur l’avancement. Récapitulatif des étapes validées et à venir. 
-_________________________________________________________________________________ 
+_______________________________________________________________________________
 
 9. Minimum Viable Product (MVP): 
 
@@ -70,4 +70,4 @@ ________________________________________________________________________________
 - Calcul des paiements. 
 - Vue d’ensemble des trois points précédents. 
 
-_________________________________________________________________________________ 25/10
+_______________________________________________________________________________
