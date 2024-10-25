@@ -29,16 +29,16 @@ ________________________________________________________________________________
 
 Les fonctionnalités sont : 
 
-a) Le suivi des places : Il doit pouvoir savoir, en un coup d’œil combien de places sont libres à chaque étage. 
+- Le suivi des places : Il doit pouvoir savoir, en un coup d’œil combien de places sont libres à chaque étage. 
 
-b) La gestion des entrées et sorties : Il veut pouvoir enregistrer facilement les plaques d’immatriculation quand les voitures entrent, et quand elles sortent que le système calcule automatiquement pendant combien de temps elles sont restées. 
+- La gestion des entrées et sorties : Il veut pouvoir enregistrer facilement les plaques d’immatriculation quand les voitures entrent, et quand elles sortent que le système calcule automatiquement pendant combien de temps elles sont restées. 
 
-c) Le calcul et la gestion des paiements : Le système peut calculer directement le montant dû en fonction du temps de stationnement dans le parking, pouvoir gérer le paiement qu’il soit en espèces ou par carte 
+- Le calcul et la gestion des paiements : Le système peut calculer directement le montant dû en fonction du temps de stationnement dans le parking, pouvoir gérer le paiement qu’il soit en espèces ou par carte.
 
-Optionnel : 
+- Les abonnements : permettre au personne qui utilise le parking d'avoir un abonnement a l'année via.
 
-- Les abonnements : permettre au personne qui utilise le parking d'avoir un abonnement a l'année via notre application   
-- Rapports détaillés : Avoir des statistiques sur l’occupation du parking et en déduire les heures de pointe ainsi que le nombre de véhicules qui passent par jour. Il aimerait également les revenus par jour, semaine et mois de son parking. 
+- Rapports détaillés : Avoir des statistiques sur l’occupation du parking et en déduire les heures de pointe ainsi que le nombre de véhicules qui passent par jour.
+
 - Des alertes automatiques : Recevoir un avertissement quand le parking est presque plein ou s'il y a un souci avec le paiement. 
 _________________________________________________________________________________ 
 
@@ -60,14 +60,12 @@ ________________________________________________________________________________
 8. Gestion du projet : 
 
 Deux réunions par semaine pour faire le point sur l’avancement. Récapitulatif des étapes validées et à venir. 
-_______________________________________________________________________________
+_________________________________________________________________________________
 
 9. Minimum Viable Product (MVP): 
 
-- Le MVP devra inclure les fonctionnalités suivantes : 
-- Suivi des places disponibles. 
-- Gestion des entrées/sorties. 
-- Calcul des paiements. 
-- Vue d’ensemble des trois points précédents. 
+Le MVP devra inclure les fonctionnalités suivantes :  
+- Gestion des entrées/sorties via l'invite de commandes. Le programme prendra en paramètre la plaque de la voiture et si elle rentre ou sort du parking.
+- Suivi des places disponibles. L'affichage sera un texte court dans l'invite de commandes qui confirme la plaque du véhicule et son état (entré/sorti). Il sera aussi précisé une misa à jour du nombre de place libre.
 
-_______________________________________________________________________________
+_________________________________________________________________________________
