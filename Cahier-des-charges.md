@@ -66,6 +66,6 @@ ________________________________________________________________________________
 
 Le MVP devra inclure les fonctionnalités suivantes :  
 - Gestion des entrées/sorties via l'invite de commandes. Le programme prendra en paramètre la plaque de la voiture et si elle rentre ou sort du parking.
-- Suivi des places disponibles. L'affichage sera un texte court dans l'invite de commandes qui confirme la plaque du véhicule et son état (entré/sorti). Il sera aussi précisé une misa à jour du nombre de place libre.
+- Suivi des places disponibles. L'affichage sera un texte court dans l'invite de commandes qui confirme la plaque du véhicule et son état (entré/sorti). Il sera aussi précisé une mise à jour du nombre de place libre.
 
 _________________________________________________________________________________
