@@ -29,11 +29,11 @@ ________________________________________________________________________________
 
 Les fonctionnalités sont : 
 
-- Le suivi des places : Il doit pouvoir savoir, en un coup d’œil combien de places sont libres à chaque étage. 
+- Le suivi des places : L'ajout d'un paramètre lors de l'exécution du programme affichera le nombre de places restantes dans l'invite de commande. 
 
-- La gestion des entrées et sorties : Il veut pouvoir enregistrer facilement les plaques d’immatriculation quand les voitures entrent, et quand elles sortent que le système calcule automatiquement pendant combien de temps elles sont restées. 
+- La gestion des entrées et sorties : L'ajout et le retrait de véhicule du parking se fait via un paramètre "--management" lors de l'exécution du programme. Celui-ci prend deux valeur: l'état du véhicule ("in", "out") et la plaque du véhicule concerné. Le programme confirme l'action par un message dans l'invite de commande. 
 
-- Le calcul et la gestion des paiements : Le système peut calculer directement le montant dû en fonction du temps de stationnement dans le parking, pouvoir gérer le paiement qu’il soit en espèces ou par carte.
+- Le calcul et la gestion des paiements : À la sortie d'un véhicule, le programme calcule automatiquement le prix à payer par le client du parking en fonction des tarifs liés aux tickets unitaires ou aux abonnements annuels. Le résultat est aussi affiché dans l'invite de commande et demande le mode de payement utilisé. Un message de confirmation sera aussi affiché par la suite.
 
 - Les abonnements : permettre au personne qui utilise le parking d'avoir un abonnement a l'année via.
 
