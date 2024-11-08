@@ -27,19 +27,21 @@ ________________________________________________________________________________
 
 ## 5. Fonctionnalités : 
 
+**L'exécution du programme ainsi que tout les affichages se font via l'invite de commande Windows.**
+
 Les fonctionnalités sont : 
 
-- Le suivi des places : L'ajout d'un paramètre lors de l'exécution du programme affichera le nombre de places restantes dans l'invite de commande. 
+- Le suivi des places : L'ajout d'un paramètre lors de l'exécution du programme affichera le nombre de places restantes. 
 
-- La gestion des entrées et sorties : L'ajout et le retrait de véhicule du parking se fait via un paramètre "--management" lors de l'exécution du programme. Celui-ci prend deux valeur: l'état du véhicule ("in", "out") et la plaque du véhicule concerné. Le programme confirme l'action par un message dans l'invite de commande. 
+- La gestion des entrées et sorties : L'ajout et le retrait de véhicule du parking se fait via un paramètre "--management" lors de l'exécution du programme. Celui-ci prend deux valeur: l'état du véhicule ("in", "out") et la plaque du véhicule concerné. Le programme confirme l'action par un message. 
 
-- Le calcul et la gestion des paiements : À la sortie d'un véhicule, le programme calcule automatiquement le prix à payer par le client du parking en fonction des tarifs liés aux tickets unitaires ou aux abonnements annuels. Le résultat est aussi affiché dans l'invite de commande et demande le mode de payement utilisé. Un message de confirmation sera aussi affiché par la suite.
+- Le calcul et la gestion des paiements : À la sortie d'un véhicule, le programme calcule automatiquement le prix à payer par le client du parking en fonction des tarifs liés aux tickets unitaires ou aux abonnements annuels. Le résultat s'affiche en euro et le programme demande ensuite le mode de payement utilisé. Un message de confirmation sera affiché par la suite.
 
-- Gestion des abonnements : permettre aux personnes disposant d'un abonnement d'une durée déterminée d'accéder au parking sans frais supplémentaires lors de la sortie. Le logiciel vérifiera automatiquement si un utilisateur possède un abonnement actif.
+- Gestion des abonnements : Permet aux personnes disposant d'un abonnement d'une durée déterminée d'accéder au parking sans frais supplémentaires lors de la sortie. Le programme vérifiera automatiquement si un utilisateur possède un abonnement actif et affiche un message de confirmation.
 
-- Rapports détaillés : Avoir des statistiques sur l’occupation du parking et en déduire les heures de pointe ainsi que le nombre de véhicules qui passent par jour.
+- Rapports détaillés : Avoir des statistiques sur l’occupation du parking et en déduire les heures de pointe ainsi que le nombre de véhicules qui passent par jour. L'ajout d'un paramètre au programme lancera le calcule du rapport et l'affichage du résultat.
 
-- Des alertes automatiques : Recevoir un avertissement quand le parking est presque plein ou s'il y a un souci avec le paiement. 
+- Des alertes automatiques : Recevoir un avertissement lors de l'ajout d'un véhicule quand le parking est presque plein. 
 _________________________________________________________________________________ 
 
 ## 6. Exigences non fonctionnelles : 
