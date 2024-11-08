@@ -35,7 +35,7 @@ Les fonctionnalités sont :
 
 - Le calcul et la gestion des paiements : À la sortie d'un véhicule, le programme calcule automatiquement le prix à payer par le client du parking en fonction des tarifs liés aux tickets unitaires ou aux abonnements annuels. Le résultat est aussi affiché dans l'invite de commande et demande le mode de payement utilisé. Un message de confirmation sera aussi affiché par la suite.
 
-- Les abonnements : permettre au personne qui utilise le parking d'avoir un abonnement a l'année via.
+- Gestion des abonnements : permettre aux personnes disposant d'un abonnement d'une durée déterminée d'accéder au parking sans frais supplémentaires lors de la sortie. Le logiciel vérifiera automatiquement si un utilisateur possède un abonnement actif.
 
 - Rapports détaillés : Avoir des statistiques sur l’occupation du parking et en déduire les heures de pointe ainsi que le nombre de véhicules qui passent par jour.
 
