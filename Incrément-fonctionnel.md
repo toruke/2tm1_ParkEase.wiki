@@ -29,10 +29,7 @@ Nous avons chacun réalisé les spécifications d'une ou plusieurs classes dans 
 Si des cas d'exceptions se présentaient nous les avons géré (RAISE).
 
 ### DEVOPS-3 : 
-Nous utilisons github dans lequel nous avons
-
-
-
+Nous utilisons github dans lequel nous avons une branche main dans laquelle se trouve nos différents fichiers comme le code, le diagramme uml, etc.
 
 
 # Code : 
