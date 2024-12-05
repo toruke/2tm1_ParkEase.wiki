@@ -31,6 +31,9 @@ Si des cas d'exceptions se présentaient nous les avons géré (RAISE).
 ### DEVOPS-3 : 
 Nous utilisons github dans lequel nous avons une branche main dans laquelle se trouve nos différents fichiers comme le code, le diagramme uml, etc.
 
+### PY2-3 : 
+Nous utilisons des lambdas par exemple dans la classe Parking dans les méthodes from_dict, to_dict, add_car,rmv_car, etc. Les lambdas sont des fonctions anonymes, écrites en une seule ligne, souvent utilisées pour des transformations ou des calculs simples. Pour prendre un exemple de notre code dans la méthode from_dict : ``` list(map(lambda c: Car.from_dict(c), data['cars_in'])) ``` , la fonction lambda est utilisée pour transformer des données brutes en objets Car.
+
 
 # Code : 
 
