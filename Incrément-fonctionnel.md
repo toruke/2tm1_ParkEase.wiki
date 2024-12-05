@@ -14,7 +14,23 @@
 On peut voir dans  notre code l'utilisation de différentes classes comme par exemple la classe Parking, Car et nous pouvons retrouver un grand nombre d'objets dans les nombreuses classes du code.
 
 ### PY1.3-clean-code : 
-Notre code respecte les bonnes pratiques de programmation. Bon choix 
+Notre code respecte les bonnes pratiques de programmation.
+
+### PROJ.2-team : 
+Nous avons réalisé ce projet en équipe et nous sommes réunis à plusieurs reprises à l'open lab pour travailler dessus.
+
+### PROJ.3-git : 
+Nous avons un github  et nous avons tous effectué plus de 2 commits en ajoutant chaque fois un message de commit expliquant l'ajout ou la modification réalisée.
+
+### IMPLEM.1_OO : 
+Nous avons chacun réalisé les spécifications d'une ou plusieurs classes dans lesquels nous avons bien précisé les pre et les post conditions.
+
+### IMPLEM.2-excep : 
+Si des cas d'exceptions se présentaient nous les avons géré (RAISE).
+
+### DEVOPS-3 : 
+Nous utilisons github dans lequel nous avons
+
 
 
 
