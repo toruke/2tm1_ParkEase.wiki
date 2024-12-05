@@ -7,3 +7,8 @@
 * Rapports détaillés : Avoir des statistiques sur l’occupation du parking et en déduire les heures de pointe ainsi que le nombre de véhicules qui passent par jour. L'ajout d'un paramètre au programme lancera le calcul du rapport et l'affichage du résultat.
 
 * Des alertes automatiques : Recevoir un avertissement lors de l'ajout d'un véhicule quand le parking est presque plein.
+
+# Code : 
+
+```
+
