@@ -10,6 +10,13 @@
 
 # AA visés : 
 
+### PY1.2-OO : 
+On peut voir dans  notre code l'utilisation de différentes classes comme par exemple la classe Parking, Car et nous pouvons retrouver un grand nombre d'objets dans les nombreuses classes du code.
+
+### PY1.3-clean-code : 
+Notre code respecte les bonnes pratiques de programmation. Bon choix 
+
+
 
 
 # Code : 
