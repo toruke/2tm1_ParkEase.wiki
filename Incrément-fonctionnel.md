@@ -32,7 +32,25 @@ Si des cas d'exceptions se présentaient nous les avons géré (RAISE).
 Nous utilisons github dans lequel nous avons une branche main dans laquelle se trouve nos différents fichiers comme le code, le diagramme uml, etc.
 
 ### PY2-3 : 
-Nous utilisons des lambdas par exemple dans la classe Parking dans les méthodes from_dict, to_dict, add_car,rmv_car, etc. Les lambdas sont des fonctions anonymes, écrites en une seule ligne, souvent utilisées pour des transformations ou des calculs simples. Pour prendre un exemple de notre code dans la méthode from_dict : ``` list(map(lambda c: Car.from_dict(c), data['cars_in'])) ``` , la fonction lambda est utilisée pour transformer des données brutes en objets Car.
+Nous utilisons des lambdas par exemple dans la classe Parking dans les méthodes from_dict, to_dict, add_car,rmv_car, etc. Les lambdas sont des fonctions anonymes, écrites en une seule ligne, souvent utilisées pour des transformations ou des calculs simples. Pour prendre un exemple de notre code dans la méthode from_dict : ``` list(map(lambda c: Car.from_dict(c), data['cars_in'])) ``` , la fonction lambda est utilisée pour transformer des données brutes en objets Car. On utilise le lambda pour éliminer la nécessité de définir des fonctions nommées pour des transformations simples et réduire le code inutile.
+
+### PY2-4 : 
+Nous utilisons des map et filter également dans la classe parking dans les méthodes from_dict, to_dict, add_car, rmv_car, etc. La fonction map applique une fonction à tous les éléments d'une séquence et filter filtre les éléments d'une séquence selon une condition. 
+
+MAP : 
+Pour prendre un exemple de notre code dans la méthode from_dict : ```list(map(lambda c: Car.from_dict(c), data['cars_in']))```, map applique la fonction ```lambda c: Car.from_dict(c)``` sur chaque élément de la liste ```data['cars_in']```.
+Ici, ```lambda c: Car.from_dict(c)``` transforme chaque dictionnaire (représentant une voiture) en un objet de la classe Car.
+list(map(...)) convertit le résultat de map (qui est un itérable) en une liste.
+
+FILTER : 
+Pour prendre un exemple de notre code dans la méthode add_car : ```list(filter(lambda c: c.plate == plate, self._cars_out))[0] ```. On veut trouver une voiture dans la liste self._cars_out dont la plaque d’immatriculation correspond exactement à celle recherchée (plate). filter applique la fonction ```lambda c: c.plate == plate``` sur chaque élément de ```self._cars_out```.
+Le résultat est un itérable contenant uniquement les éléments (objets Car) pour lesquels la condition ```c.plate == plate``` est vraie.
+list(filter(...)) convertit cet itérable en liste.
+[0] sélectionne le premier élément de cette liste, supposant que la plaque est unique.
+
+
+
+
 
 
 # Code : 
