@@ -37,6 +37,9 @@ Nous utilisons des lambdas par exemple dans la classe Parking dans les méthodes
 ### PY2-4 : 
 Nous utilisons des map et filter également dans la classe parking dans les méthodes from_dict, to_dict, add_car, rmv_car, etc. La fonction map applique une fonction à tous les éléments d'une séquence et filter filtre les éléments d'une séquence selon une condition. 
 
+### AGILE-2 : 
+Oui, nous validons bien cette compétence car on a suivi un cahier des charges qui contient des User Stories reliées directement aux fonctionnalités du code. Exemple : En tant qu'utilisateur, je veux enregistrer une voiture dans le parking afin de suivre les places disponibles", cela correspond à une méthode comme add_car() dans votre code.
+
 MAP : 
 Pour prendre un exemple de notre code dans la méthode from_dict : ```list(map(lambda c: Car.from_dict(c), data['cars_in']))```, map applique la fonction ```lambda c: Car.from_dict(c)``` sur chaque élément de la liste ```data['cars_in']```.
 Ici, ```lambda c: Car.from_dict(c)``` transforme chaque dictionnaire (représentant une voiture) en un objet de la classe Car.
