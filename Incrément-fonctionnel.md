@@ -51,6 +51,9 @@ list(filter(...)) convertit cet itérable en liste.
 ### AGILE-2 : 
 Oui, nous validons bien cette compétence car on a suivi un cahier des charges qui contient des User Stories reliées directement aux fonctionnalités du code. Exemple : En tant qu'utilisateur, je veux enregistrer une voiture dans le parking afin de suivre les places disponibles", cela correspond à une méthode comme add_car() dans votre code.
 
+### AGILE-3 : 
+Nous avons bel et bien fait au moins trois itérations fonctionnelles du projet (MVP inclus). Nous avons des étapes successives d'amélioration où de nouvelles fonctionnalités ou corrections sont ajoutées. Chaque itération a été testée et a apporté des améliorations significatives.
+
 
 
 # Code : 
