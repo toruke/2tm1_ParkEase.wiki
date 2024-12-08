@@ -1,5 +1,5 @@
 [Parking.py](https://github.com/toruke/2tm1_ParkEase/blob/old-state/libs/parking/parking.py)
-```
+``` python3
 class Subscription:
     """ Monthly car park subscription.
 
