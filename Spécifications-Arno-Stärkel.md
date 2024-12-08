@@ -1,6 +1,6 @@
 J'ai spécifié les class Car et Ticket : [parking.py](https://github.com/toruke/2tm1_ParkEase/blob/clement_old-state/libs/parking/parking.py) 
 
-``` 
+``` python3
 class Ticket:
     def __init__(self, plate, arrival=None):
         """ Initializes a new Ticket object.
