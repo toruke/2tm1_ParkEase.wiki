@@ -9,9 +9,6 @@ class Ticket:
                 -The plate of the car (must be a non-empty string).
                 -`arrival` must be a datetime object.
             POST: A Ticket object is initialized with the specified or default values.
-            RAISE:
-                -ValueError if the plate is not a non-empty string.
-                -ValueError if the arrival is not a datetime object
         """
         self._plate = plate
         self._arrival = datetime.now() if arrival is None else arrival
@@ -66,9 +63,6 @@ class Car:
                    - A list of Ticket objects associated with the car or None (default: empty list).
                    - The subscription associated with the car (default None).
                POST: A Car object is initialized with the specified or default values.
-               RAISE:
-                   - TypeError if plate is not a string or tickets is not a list.
-                   - ValueError if plate is an empty string.
         """
         self._plate = plate
         self._tickets = [] if tickets is None else tickets
@@ -116,7 +110,6 @@ class Car:
 
             PRE: The car must have a valid plate number (non-empty string).
             POST: A new Ticket object is created with the car's plate and added to the tickets list.
-            RAISE: ValueError: If the car's plate is invalid (e.g., None or empty string).
         """
         self._tickets.append(Ticket(self._plate))
 
@@ -124,7 +117,6 @@ class Car:
         """ Adds a subscription to the car object.
 
             PRE:
-                -The car may or may not already have a subscription.
                 -`length` is an integer representing the subscription duration in months.
             POST:
                 -A new subscription is added to the car if there is no active subscription.
@@ -147,9 +139,6 @@ class Car:
                 -`length` is an integer representing the subscription duration in months.
             POST:
                 -Extends the car's subscription to the specified length.
-            RAISE:
-                -ValueError if `length` is not a positive integer.
-                -AttributeError if there is no active subscription to extend.
         """
         self._sub.extend(length)
 
