@@ -4,4 +4,6 @@ Le tableau avec la liste des valeurs de tests identifiées => https://1drv.ms/x/
 
 Un lien vers la ou les classes de tests unitaires => [unittest_arno.py](https://github.com/toruke/2tm1_ParkEase/blob/main/unittest/arno/unittest_arno.py)
 
-Un bilan des tests : ont-ils "réussi" du permier coup? Vous ont-ils aidés à identifier des failles dans votre code? Quel est le code coverage de vos tests sur les méthodes testées?
+Un bilan des tests : ont-ils "réussi" du premier coup? Vous ont-ils aidés à identifier des failles dans votre code? Quel est le code coverage de vos tests sur les méthodes testées?
+
+Tous mes tests n'ont pas réussi du premier coup mais c'était des erreurs côté test et non de la class. En effet, 2 tests ont échoué après le premier essai mais j'ai réussi à rectifier les erreurs pour que tous les tests fonctionnent.
