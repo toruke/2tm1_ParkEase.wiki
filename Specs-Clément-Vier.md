@@ -40,7 +40,7 @@ class Parking:
         POST: A list of all Ticket objects in the parking lot.
         """
         all_tickets = []
-        for car in self._cars_in + self._cars_out:
+        for car in self.all_cars:
             all_tickets += car.tickets
         return all_tickets
 
