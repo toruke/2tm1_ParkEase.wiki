@@ -178,11 +178,17 @@ class ParkEaseGUI:
 
     def toggle_fullscreen(self):
         """
-        Bascule entre le mode plein écran et le mode fenêtre normale.
+    Bascule entre le mode plein écran et le mode fenêtre normale.
 
-        PRE : La fenêtre principale est initialisée.
-        POST : L'état plein écran est inversé.
-        """
+    PRE :
+        - La fenêtre principale (self.fenetre) est déjà initialisée et visible à l'écran.
+        - L'attribut "-fullscreen" de tkinter est supporté par le système d'exploitation.
+
+    POST :
+        - L'état plein écran de la fenêtre est inversé.
+        - Si la fenêtre était en mode plein écran, elle repasse en mode fenêtre normale.
+        - Si la fenêtre était en mode fenêtre normale, elle passe en mode plein écran.
+    """
         is_fullscreen = self.fenetre.attributes("-fullscreen")
         self.fenetre.attributes("-fullscreen", not is_fullscreen)
 
